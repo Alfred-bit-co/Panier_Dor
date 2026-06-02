@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Panier d'Or - Validez votre commande et choisissez le mode de livraison.">
+    <title>Panier d'Or - Commandes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/commandes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><span class="gold">Panier</span> d'Or</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="boutique.html">Boutique</a>
+                <a href="commandes.html" class="active">Commandes</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-icons">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="orders-header">
+        <div class="container">
+            <h1>Votre Panier</h1>
+            <p>Vérifiez vos articles et passez commande</p>
+        </div>
+    </section>
+
+    <section class="cart-section">
+        <div class="container">
+            <div class="cart-layout">
+                <div class="cart-items">
+                    <div class="cart-header">
+                        <h3>Articles (<span id="cartItemsCount">0</span>)</h3>
+                    </div>
+                    <div id="cartItemsList" class="cart-list"></div>
+                </div>
+                <div class="cart-summary">
+                    <h3>Résumé</h3>
+                    <div class="summary-details">
+                        <div class="summary-row"><span>Total articles:</span><span id="totalItems">0</span></div>
+                        <div class="summary-row total"><span>Total à payer:</span><span id="totalPrice">0 FCFA</span></div>
+                    </div>
+                    <button id="checkoutBtn" class="checkout-btn"><i class="fab fa-whatsapp"></i> Passer commande</button>
+                    <button id="clearCartBtn" class="clear-cart-btn"><i class="fas fa-trash"></i> Vider le panier</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="checkoutModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Informations de livraison</h2>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label>Nom complet *</label>
+                    <input type="text" id="nom" required placeholder="Votre nom et prénom">
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="email" required placeholder="exemple@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Téléphone *</label>
+                    <input type="tel" id="phone" required placeholder="+228 XX XX XX XX">
+                </div>
+                <div class="form-group">
+                    <label>Mode de livraison *</label>
+                    <select id="deliveryMethod" required>
+                        <option value="">Sélectionnez</option>
+                        <option value="gozem">Livraison Gozem (le prix dépendra de votre emplacement)</option>
+                        <option value="boutique">Retrait boutique (Gratuit)</option>
+                        <option value="Bus">livraison par bus (le prix dépends du poids de votre colis + l'emplacement)</option>
+                    </select>
+                </div>
+                <div id="addressField" style="display:none;">
+                    <div class="form-group">
+                        <label>Adresse de livraison *</label>
+                        <input type="text" id="address" placeholder="Quartier, rue, point de repère">
+                    </div>
+                    <div class="form-group">
+                        <label>Complément</label>
+                        <input type="text" id="addressDetails" placeholder="Appartement, étage...">
+                    </div>
+                </div>
+                <button type="submit" class="submit-order-btn"><i class="fab fa-whatsapp"></i> Confirmer sur WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Panier d'Or</h3>
+                    <p>Votre partenaire de confiance pour tous vos besoins en alimentation et fournitures au Togo.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> +228 90 18 05 08</p>
+                    <p><i class="fas fa-envelope"></i> contact@panierdor.tg</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Lomé, Togo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Panier d'Or - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="js/panier.js"></script>
+    <script src="js/produits.js"></script>
+    <script src="js/commandes.js"></script>
+</body>
+</html>

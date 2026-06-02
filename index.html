@@ -1,0 +1,451 @@
+﻿<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <meta
+      name="description"
+      content="Panier d'Or - Votre boutique d'alimentation générale et fournitures au Togo. Livraison rapide par Gozem."
+    />
+    <meta name="theme-color" content="#1a4d3e" />
+    <title>Panier d'Or - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="img/LOGO.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1><span class="gold">Panier</span> d'Or</h1>
+        </div>
+        <div class="nav-links">
+          <a href="index.html" class="active">Accueil</a>
+          <a href="boutique.html">Boutique</a>
+          <a href="commandes.html">Commandes</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-icons">
+          <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </div>
+          <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="slider-container">
+        <div class="slider">
+          <div class="slide active slide-market">
+            <div class="slide-content">
+              <span class="hero-eyebrow">Épicerie générale premium</span>
+              <h2>Votre marché du quotidien, en plus simple</h2>
+              <p>Produits alimentaires, boissons, maison et fournitures réunis dans une boutique claire et rapide.</p>
+              <a href="boutique.html" class="slide-btn"><i class="fas fa-bag-shopping"></i> Explorer la boutique</a>
+            </div>
+          </div>
+          <div class="slide slide-pantry">
+            <div class="slide-content">
+              <span class="hero-eyebrow">Produits essentiels</span>
+              <h2>Des essentiels fiables pour chaque foyer</h2>
+              <p>Riz, pâtes, conserves, épices, produits d'hygiène et articles utiles au même endroit.</p>
+              <a href="boutique.html?category=alimentation" class="slide-btn"><i class="fas fa-bowl-food"></i> Voir l'alimentation</a>
+            </div>
+          </div>
+          <div class="slide slide-delivery">
+            <div class="slide-content">
+              <span class="hero-eyebrow">Service rapide</span>
+              <h2>Commande fluide, service proche de vous</h2>
+              <p>Préparez votre panier en ligne, puis confirmez la commande directement sur WhatsApp.</p>
+              <a href="commandes.html" class="slide-btn"><i class="fab fa-whatsapp"></i> Passer commande</a>
+            </div>
+          </div>
+        </div>
+        <button class="slider-btn prev">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn next">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="slider-dots"></div>
+      </div>
+    </section>
+
+    <section class="promise-strip">
+      <div class="container promise-grid">
+        <div class="promise-item">
+          <i class="fas fa-leaf"></i>
+          <div>
+            <strong>Sélection soignée</strong>
+            <span>Produits utiles et fiables</span>
+          </div>
+        </div>
+        <div class="promise-item">
+          <i class="fas fa-truck-fast"></i>
+          <div>
+            <strong>Commande facile</strong>
+            <span>Panier puis WhatsApp</span>
+          </div>
+        </div>
+        <div class="promise-item">
+          <i class="fas fa-award"></i>
+          <div>
+            <strong>Qualité constante</strong>
+            <span>Service propre et attentif</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="welcome">
+      <div class="container">
+        <div class="welcome-content">
+          <div class="welcome-copy">
+            <span class="section-kicker">Notre maison</span>
+            <h2>Bienvenue chez <span class="gold">Panier d'Or</span></h2>
+            <p>
+              Une boutique pensée pour les familles, les bureaux et les petits commerces :
+              des produits essentiels, une navigation simple et une commande rapide.
+            </p>
+            <a href="boutique.html" class="text-link">Découvrir nos rayons <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="welcome-gallery" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="">
+            <img src="https://images.unsplash.com/photo-1506368249639-73a05d6f6488?auto=format&fit=crop&w=700&q=80" alt="">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=80" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="container">
+        <h2 class="section-title">Nos Catégories</h2>
+        <div class="categories-grid">
+          <div class="category-card" data-category="alimentation">
+            <div class="category-icon"><i class="fas fa-bowl-food"></i></div>
+            <h3>Alimentation</h3>
+            <p>Riz, pâtes, conserves</p>
+          </div>
+          <div class="category-card" data-category="boissons">
+            <div class="category-icon"><i class="fas fa-wine-glass"></i></div>
+            <h3>Boissons</h3>
+            <p>Eaux, jus, vins</p>
+          </div>
+          <div class="category-card" data-category="bureau">
+            <div class="category-icon"><i class="fas fa-pen-nib"></i></div>
+            <h3>Fournitures</h3>
+            <p>Papeterie, cahiers</p>
+          </div>
+          <div class="category-card" data-category="hygiene">
+            <div class="category-icon"><i class="fas fa-soap"></i></div>
+            <h3>Hygiène</h3>
+            <p>Savons, dentifrices</p>
+          </div>
+          <div class="category-card" data-category="epicerie">
+            <div class="category-icon">
+              <i class="fas fa-mortar-pestle"></i>
+            </div>
+            <h3>Épicerie</h3>
+            <p>Épices, huiles</p>
+          </div>
+          <div class="category-card" data-action="orders">
+            <div class="category-icon"><i class="fas fa-truck-fast"></i></div>
+            <h3>Livraison</h3>
+            <p>Commande via WhatsApp</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-order">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Commande simple</span>
+          <h2 class="section-title">Comment commander</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <i class="fas fa-magnifying-glass"></i>
+            <h3>Choisissez vos produits</h3>
+            <p>Parcourez la boutique, filtrez par catégorie ou recherchez directement un article.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <i class="fas fa-basket-shopping"></i>
+            <h3>Ajoutez au panier</h3>
+            <p>Composez votre panier avec les quantités souhaitées, puis vérifiez le récapitulatif.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <i class="fab fa-whatsapp"></i>
+            <h3>Confirmez sur WhatsApp</h3>
+            <p>Envoyez la commande en un clic pour finaliser les détails de livraison ou de retrait.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular-products">
+      <div class="container">
+        <h2 class="section-title">Produits Populaires</h2>
+        <div class="products-grid" id="popularProducts"></div>
+      </div>
+    </section>
+
+    <section class="history">
+      <div class="container">
+        <div class="history-content">
+          <h2 class="section-title">
+            Notre <span class="gold">Histoire</span>
+          </h2>
+          <p>
+            Panier d'Or accompagne les familles, bureaux et commerces de Lomé
+            avec des produits essentiels, fiables et accessibles. Notre priorité :
+            une boutique claire, une commande simple et un service attentif.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION AVIS CLIENTS AJOUTÉE ========== -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Votre avis compte</span>
+          <h2 class="section-title">Ce que nos clients disent</h2>
+        </div>
+
+        <!-- Affichage des avis existants -->
+        <div class="reviews-grid" id="reviewsContainer">
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="review-text">"Service impeccable et livraison rapide. Je recommande vivement Panier d'Or !"</p>
+            <div class="review-author">
+              <i class="fas fa-user-circle"></i>
+              <span>Amélie K.</span>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <p class="review-text">"Produits de qualité, équipe réactive. La commande via WhatsApp est très pratique."</p>
+            <div class="review-author">
+              <i class="fas fa-user-circle"></i>
+              <span>Jean-Marc D.</span>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+            <p class="review-text">"Large choix de produits, livraison Gozem rapide. Très satisfait."</p>
+            <div class="review-author">
+              <i class="fas fa-user-circle"></i>
+              <span>Fatima S.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulaire pour laisser un avis -->
+        <div class="review-form-container">
+          <h3>Laissez votre avis</h3>
+          <form id="reviewForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Votre nom *</label>
+                <input type="text" id="reviewName" required placeholder="Ex: Jean Dupont">
+              </div>
+              <div class="form-group">
+                <label>Note *</label>
+                <div class="rating-input">
+                  <i class="far fa-star" data-rating="1"></i>
+                  <i class="far fa-star" data-rating="2"></i>
+                  <i class="far fa-star" data-rating="3"></i>
+                  <i class="far fa-star" data-rating="4"></i>
+                  <i class="far fa-star" data-rating="5"></i>
+                  <input type="hidden" id="reviewRating" required>
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Votre avis *</label>
+              <textarea id="reviewMessage" rows="4" required placeholder="Partagez votre expérience avec Panier d'Or..."></textarea>
+            </div>
+            <button type="submit" class="submit-review-btn">
+              <i class="fas fa-paper-plane"></i> Envoyer mon avis
+            </button>
+          </form>
+          <div id="reviewSuccess" class="review-success" style="display: none;">
+            <i class="fas fa-check-circle"></i>
+            <p>Merci pour votre avis ! Il a bien été envoyé.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Panier d'Or</h3>
+            <p>
+              Votre partenaire de confiance pour tous vos besoins en
+              alimentation et fournitures au Togo.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p><i class="fas fa-phone"></i> +228 90 18 05 08</p>
+            <p><i class="fas fa-envelope"></i> contact@panierdor.tg</p>
+            <p><i class="fas fa-map-marker-alt"></i> Lomé, Togo</p>
+          </div>
+          <div class="footer-section">
+            <h4>Suivez-nous</h4>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Panier d'Or - Tous droits réservés</p>
+        </div>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/panier.js"></script>
+    <script src="js/produits.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Script pour la gestion des avis -->
+    <script>
+      // Gestion des étoiles pour la notation
+      const stars = document.querySelectorAll('.rating-input i');
+      const ratingInput = document.getElementById('reviewRating');
+      
+      if (stars.length) {
+        stars.forEach(star => {
+          star.addEventListener('click', function() {
+            const rating = parseInt(this.dataset.rating);
+            ratingInput.value = rating;
+            
+            // Mettre à jour l'affichage des étoiles
+            stars.forEach((s, index) => {
+              if (index < rating) {
+                s.className = 'fas fa-star';
+              } else {
+                s.className = 'far fa-star';
+              }
+            });
+          });
+          
+          star.addEventListener('mouseenter', function() {
+            const rating = parseInt(this.dataset.rating);
+            stars.forEach((s, index) => {
+              if (index < rating) {
+                s.className = 'fas fa-star';
+              } else {
+                s.className = 'far fa-star';
+              }
+            });
+          });
+        });
+        
+        // Réinitialiser au survol de la zone
+        document.querySelector('.rating-input').addEventListener('mouseleave', function() {
+          const currentRating = parseInt(ratingInput.value) || 0;
+          stars.forEach((s, index) => {
+            if (index < currentRating) {
+              s.className = 'fas fa-star';
+            } else {
+              s.className = 'far fa-star';
+            }
+          });
+        });
+      }
+      
+      // Gestion de l'envoi du formulaire
+      const reviewForm = document.getElementById('reviewForm');
+      const reviewSuccess = document.getElementById('reviewSuccess');
+      
+      if (reviewForm) {
+        reviewForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          
+          const name = document.getElementById('reviewName').value.trim();
+          const rating = document.getElementById('reviewRating').value;
+          const message = document.getElementById('reviewMessage').value.trim();
+          
+          if (!name || !rating || !message) {
+            alert('Veuillez remplir tous les champs et sélectionner une note');
+            return;
+          }
+          
+          // Afficher les étoiles en texte
+          const starsText = '★'.repeat(parseInt(rating)) + '☆'.repeat(5 - parseInt(rating));
+          
+          // Construire l'email
+          const subject = `Nouvel avis - Panier d'Or de ${name}`;
+          const body = `Nom: ${name}\nNote: ${rating}/5 (${starsText})\n\nAvis:\n${message}\n\n---\nDate: ${new Date().toLocaleString('fr-FR')}`;
+          
+          // Envoyer par email
+          window.location.href = `mailto:alfredayitou@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          
+          // Afficher le message de succès
+          reviewForm.style.display = 'none';
+          reviewSuccess.style.display = 'block';
+          
+          // Réinitialiser après 5 secondes
+          setTimeout(() => {
+            reviewForm.reset();
+            reviewForm.style.display = 'flex';
+            reviewForm.style.flexDirection = 'column';
+            reviewSuccess.style.display = 'none';
+            ratingInput.value = '';
+            stars.forEach(star => star.className = 'far fa-star');
+          }, 5000);
+        });
+      }
+    </script>
+  </body>
+</html>

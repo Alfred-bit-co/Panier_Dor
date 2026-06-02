@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Boutique Panier d'Or - Découvrez tous nos produits d'alimentation, fournitures et hygiène au Togo.">
+    <title>Panier d'Or - Boutique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/boutique.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><span class="gold">Panier</span> d'Or</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="boutique.html" class="active">Boutique</a>
+                <a href="commandes.html">Commandes</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-icons">
+                <div class="cart-icon" role="button" tabindex="0" aria-label="Voir le panier">
+                    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="menu-toggle" role="button" tabindex="0" aria-label="Ouvrir le menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="shop-header">
+        <div class="container">
+            <h1>Découvrez notre boutique</h1>
+            <p>
+                Trouvez rapidement vos produits du quotidien et ajoutez-les au panier en quelques clics.
+            </p>
+        </div>
+    </section>
+
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-controls">
+                <div class="search-bar">
+                    <label class="sr-only" for="searchInput">Rechercher un produit</label>
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <input type="search" id="searchInput" placeholder="Rechercher un produit..." autocomplete="off">
+                </div>
+                <div class="filter-buttons" aria-label="Filtrer les produits par catégorie">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="alimentation">Alimentation</button>
+                    <button class="filter-btn" data-filter="boissons">Boissons</button>
+                    <button class="filter-btn" data-filter="bureau">Fournitures</button>
+                    <button class="filter-btn" data-filter="hygiene">Hygiène</button>
+                    <button class="filter-btn" data-filter="epicerie">Épicerie</button>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i><p>Chargement...</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Panier d'Or</h3>
+                    <p>Votre partenaire de confiance pour tous vos besoins en alimentation et fournitures au Togo.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> +228 90 18 05 08</p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> contact@panierdor.tg</p>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Lomé, Togo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Panier d'Or - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+
+    <script src="js/panier.js"></script>
+    <script src="js/produits.js"></script>
+    <script src="js/boutique.js"></script>
+</body>
+</html>
